@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Algorytm k najbliższych sąsiadów (KNN): klasyfikacja i predykcja
 
