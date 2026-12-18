@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Grupowanie danych algorytmem K-means
 
