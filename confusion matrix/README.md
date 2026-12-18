@@ -1,4 +1,4 @@
-# Polish version
+# Polish version (English version below)
 
 # Ocena klasyfikatora KNN: macierz pomyłek
 
